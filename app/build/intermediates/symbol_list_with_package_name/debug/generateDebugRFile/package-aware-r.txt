@@ -1,0 +1,3 @@
+com.aquaguard
+string app_name
+style AppTheme
