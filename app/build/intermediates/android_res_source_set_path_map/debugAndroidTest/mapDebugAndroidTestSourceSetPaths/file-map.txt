@@ -1,0 +1,5 @@
+com.aquaguard.test.app-updated_navigation_xml-0 C:\Users\Nadun N. Wijekoon\AquaGuard\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.aquaguard.test.app-packageDebugAndroidTestResources-1 C:\Users\Nadun N. Wijekoon\AquaGuard\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.aquaguard.test.app-packageDebugAndroidTestResources-2 C:\Users\Nadun N. Wijekoon\AquaGuard\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.aquaguard.test.app-debugAndroidTest-3 C:\Users\Nadun N. Wijekoon\AquaGuard\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+gradleHome-0 C:\Users\Nadun N. Wijekoon\.gradle
